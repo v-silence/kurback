@@ -1,0 +1,39 @@
+TABLE 0: rows=3
+  row 0:  |  | 
+  row 1: МИНОБРНАУКИ РОССИИ
+  row 2: Федеральное государственное бюджетное образовательное учреждение высшего образования «МИРЭА – Российский технологический университет» РТУ МИРЭА 
+TABLE 1: rows=18
+  row 0: СУБД | система управления базами данных
+  row 1: API | Application Programming Interface
+  row 2: CD | Continuous Delivery / Continuous Deployment
+  row 3: CI | Continuous Integration
+  row 4: CRUD | Create, Read, Update, Delete
+  row 5: CSS | Cascading Style Sheets
+  row 6: ORM | Object-Relational Mapping, механизм объектно-реляционного отображения
+  row 7: HTML | HyperText Markup Language
+TABLE 2: rows=7
+  row 0: Критерий | Крупные агрегаторы (Ticketmaster, Kassir.ru) | Брокерские веб-платформы | Системы отдельных площадок | Разрабатываемая система
+  row 1: Онлайн-бронирование | Отсутствует | Частично реализовано | Частично реализовано | Полностью реализовано
+  row 2: Удобство интерфейса | Устаревший | Средний | Современный | Современный
+  row 3: Открытый исходный код | Нет | Нет | Нет | Да
+  row 4: Ролевая модель доступа | Есть | Есть | Отсутствует | Есть
+  row 5: Стоимость | Высокая комиссия | Комиссия с продаж | Частично платная | Бесплатно
+  row 6: Возможность кастомизации | Низкая | Низкая | Средняя | Высокая
+TABLE 3: rows=14
+  row 0: Метод | Эндпоинт | Описание | Аутентификация
+  row 1: POST | /api/auth/register/ | Регистрация нового пользователя | Нет
+  row 2: POST | /api/auth/login/ | Вход, получение JWT access + refresh токенов | Нет
+  row 3: POST | /api/auth/refresh/ | Обновление access-токена | Нет
+  row 4: GET | /api/auth/me/ | Получение данных текущего пользователя | Да
+  row 5: PATCH | /api/auth/me/ | Обновление профиля пользователя | Да
+  row 6: GET | /api/events/ | Список опубликованных мероприятий (с фильтрами) | Нет
+  row 7: POST | /api/events/ | Создание нового мероприятия | Да (organizer)
+TABLE 4: rows=16
+  row 0: POST | /api/events/{id}/cancel/ | Отмена мероприятия | Да (organizer/admin)
+  row 1: GET | /api/events/{id}/ticket-types/ | Список типов билетов мероприятия | Нет
+  row 2: POST | /api/events/{id}/ticket-types/ | Создание типа билета | Да (organizer)
+  row 3: PATCH | /api/ticket-types/{id}/ | Редактирование типа билета | Да (organizer)
+  row 4: DELETE | /api/ticket-types/{id}/ | Удаление типа билета | Да (organizer)
+  row 5: POST | /api/bookings/ | Создание брони (атомарное резервирование) | Да (buyer)
+  row 6: GET | /api/bookings/ | Список броней текущего пользователя | Да
+  row 7: GET | /api/bookings/{id}/ | Детали брони | Да (owner)
